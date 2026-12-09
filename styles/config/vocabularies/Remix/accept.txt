@@ -25,6 +25,7 @@ Claude
 Coinbase
 Collab
 config
+cryptocurrencies
 custodies
 contract_deployer
 DApp
