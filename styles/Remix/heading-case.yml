@@ -41,6 +41,7 @@ exceptions:
   - Klaytn
   - MCPs
   - Mainnet
+  - Monad
   - MetaMask
   - Nahmii
   - Noir
@@ -65,6 +66,7 @@ exceptions:
   - URL
   - URLs
   - Uniswap
+  - VM
   - VSCode
   - Vyper
   - WalletConnect
@@ -130,6 +132,7 @@ exceptions:
   - Klaytn
   - MCPs
   - Mainnet
+  - Monad
   - MetaMask
   - Nahmii
   - Noir
@@ -154,6 +157,7 @@ exceptions:
   - URL
   - URLs
   - Uniswap
+  - VM
   - VSCode
   - Vyper
   - WalletConnect
@@ -219,6 +223,7 @@ exceptions:
   - Klaytn
   - MCPs
   - Mainnet
+  - Monad
   - MetaMask
   - Nahmii
   - Noir
@@ -243,6 +248,7 @@ exceptions:
   - URL
   - URLs
   - Uniswap
+  - VM
   - VSCode
   - Vyper
   - WalletConnect
