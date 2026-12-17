@@ -99,6 +99,8 @@ The Remix VM is a sandbox blockchain in the browser. Transactions do not require
 
 The Remix VM supports multiple EVM forks letting you simulate different network conditions without connecting to a live chain.
 
+To test contracts against Monad's execution rules instead of Ethereum's, use the {doc}`Monad VM </monad>`.
+
 The **state** of the Remix VM chain is saved in the **.states folder** in the File Explorer. If you do not want the Remix VM state to be saved, uncheck **Save environment state** in the Settings panel.
 
 Saving the state means you can refresh the browser and not lose your work, the caveat being that browser storage is inherently unstable. To avoid relying on browser storage, enable cloud storage, which saves your workspace to your Remix account and syncs every change, or push your workspace to a remote repository. See {doc}`File Explorer </file_explorer>` for how to enable cloud storage.

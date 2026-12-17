@@ -96,6 +96,7 @@ Useful Links
    settings
    solidity_editor
    run
+   monad
    udapp
    run_proxy_contracts
    quickdapp
